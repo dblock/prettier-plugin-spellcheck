@@ -21,7 +21,7 @@ jobs:
         node-version: [22.18.0, 24.x]
         prettier-version: [3.7.0, locked]
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v5
         with:
           node-version: ${{ matrix.node-version }}
